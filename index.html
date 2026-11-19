@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060d1b"><title>Six App UI Secrets — Interactive UX Lab</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span>✳</span> INTERFACE LAB <small>APP SECRETS / 06</small></a><span class="top-tag"><i></i> SIX PATTERNS</span></header>
+<main>
+<section class="hero"><div class="eyebrow"><i></i> APP SECRETS · HIDDEN DETAILS</div><h1>Six apps.<br><em>Six secrets.</em></h1><p>Small interface decisions that quietly remove friction. Explore the patterns and try each interaction.</p><div class="hero-line"><span>01 — 06</span><b></b><span>INTERACTIVE UX STUDY</span></div></section>
+<div class="secrets">
+<section class="secret" id="instagram">
+ <header class="secret-head"><div><div class="number">SECRET 01 — INSTAGRAM</div><h2>Tap <em>anywhere.</em></h2></div><span class="counter">01 / 06</span></header>
+ <div class="demo">
+  <div class="demo-label">INSTAGRAM · DOUBLE TAP TO LIKE</div>
+  <div class="insta">
+   <div class="insta-top"><span class="avatar ava1"></span><b>luna.vale</b><span class="dots">•••</span></div>
+   <div class="photo" id="instaPhoto" aria-label="Abstract blue city skyline at night"><div class="moon"></div><div class="skyline"><i></i><i></i><i></i><i></i><i></i></div><div class="heart-pop">♥</div><span class="photo-label">PHOTO 300 × 300 px</span></div>
+   <div class="insta-actions"><button id="likeBtn" aria-label="Like post">♡</button><button aria-label="Comment">▢</button><button aria-label="Share">➤</button><span>♡ <b>1,204 likes</b></span></div>
+   <div class="like-chip">♥ HEART 24 px</div>
+   <div class="insta-caption"><b>luna.vale</b> city lights tonight.</div>
+  </div>
+  <div class="annotation"><b>SECRET · HIT AREA</b><span>Make the tap target larger than the icon.</span></div>
+ </div>
+ <p class="takeaway">Bigger targets are faster to hit. <strong>Make the action area bigger than the icon.</strong></p>
+</section>
+
+<section class="secret" id="google">
+ <header class="secret-head"><div><div class="number">SECRET 02 — GOOGLE</div><h2>Don't type, <em>pick.</em></h2></div><span class="counter">02 / 06</span></header>
+ <div class="demo">
+  <div class="demo-label">GOOGLE · AUTOCOMPLETE BEFORE SUBMIT</div>
+  <div class="google-ui">
+   <div class="search-box"><span>⌕</span><input id="searchInput" value="wea" aria-label="Search query"><button id="clearSearch" aria-label="Clear search">×</button><span>🎙</span></div>
+   <div class="suggestions" id="suggestions">
+    <button data-query="weather"><span>⌕</span> weather</button>
+    <button data-query="weather tomorrow"><span>⌕</span> weather tomorrow</button>
+    <button data-query="weather radar"><span>⌕</span> weather radar</button>
+    <button data-query="weather this weekend"><span>⌕</span> weather this weekend</button>
+    <button data-query="weave"><span>⌕</span> weave</button>
+   </div>
+   <div class="keyboard"><div>Q W E R T Y U I O P</div><div>A S D F G H J K L</div><div>⇧ Z X C V B N M ⌫</div><div><span>?123</span><span>English</span><span>↵</span></div></div>
+   <div class="suggest-meta"><span>13 KEYS</span><span>FINISHED IN 1 TAP</span></div>
+   <p class="picked" id="pickedQuery">Pick a suggestion to complete the search.</p>
+  </div>
+  <div class="annotation"><b>SECRET · RECOGNITION OVER RECALL</b><span>Let people pick instead of typing from memory.</span></div>
+ </div>
+ <p class="takeaway">Picking is easier than spelling. <strong>Let people pick instead of typing.</strong></p>
+</section>
+
+<section class="secret" id="netflix">
+ <header class="secret-head"><div><div class="number">SECRET 03 — NETFLIX</div><h2>There when <em>you need it.</em></h2></div><span class="counter">03 / 06</span></header>
+ <div class="demo">
+  <div class="demo-label">NETFLIX · CONTEXTUAL CONTROLS</div>
+  <div class="netflix-ui">
+   <div class="episode-art"><span>EPISODE 3</span><div class="silhouette"></div></div>
+   <div class="episode-title"><b>Episode 3 · The Signal</b><small>42 min · Season 1</small></div>
+   <div class="video-progress"><span></span><i></i></div>
+   <div class="video-time"><span>0:11</span><span>42:10</span></div>
+   <div class="video-actions"><button id="resumeBtn">▶ &nbsp; Resume</button><button id="myListBtn">＋ &nbsp; My List</button></div>
+   <div class="context-note" id="resumeNote">Continue right where you left off.</div>
+  </div>
+  <div class="annotation"><b>SECRET · RIGHT PLACE, RIGHT TIME</b><span>Show the action when the user needs it.</span></div>
+ </div>
+ <p class="takeaway">It's there exactly when you need it. <strong>Context beats clutter.</strong></p>
+</section>
+
+<section class="secret" id="amazon">
+ <header class="secret-head"><div><div class="number">SECRET 04 — AMAZON</div><h2>One tap <em>to buy.</em></h2></div><span class="counter">04 / 06</span></header>
+ <div class="demo">
+  <div class="demo-label">AMAZON · FEWER STEPS</div>
+  <div class="amazon-ui">
+   <div class="product-art"><div class="cube">◇</div></div>
+   <div class="product-name">Wireless Earbuds Pro</div><div class="product-price">$79.99 <small>Arrives tomorrow</small></div>
+   <div class="product-options"><span>Color</span><span>Address</span><span>Delivery</span><span>Payment</span></div>
+   <button class="buy-now" id="buyNow">Buy Now</button><button class="add-cart" id="addCart">Add to Cart</button>
+   <div class="order-confirm" id="orderConfirm">✓ &nbsp; Order placed!</div>
+   <div class="steps-label">SECRET · FEWER STEPS</div><div class="step-count"><b id="stepCount">1 tap</b><span>instead of 6 steps</span></div>
+  </div>
+  <div class="annotation"><b>SECRET · REMOVE FRICTION</b><span>Every step removed is one less place to quit.</span></div>
+ </div>
+ <p class="takeaway">Every step removed is one less place to quit. <strong>Reduce the path to action.</strong></p>
+</section>
+
+<section class="secret" id="whatsapp">
+ <header class="secret-head"><div><div class="number">SECRET 05 — WHATSAPP</div><h2>Two ticks, <em>three states.</em></h2></div><span class="counter">05 / 06</span></header>
+ <div class="demo">
+  <div class="demo-label">WHATSAPP · MESSAGE DELIVERY STATES</div>
+  <div class="chat-ui">
+   <div class="chat-top"><span>‹</span><span class="chat-avatar">S</span><div><b>Sam</b><small>online</small></div><span class="chat-more">⋮</span></div>
+   <div class="chat-messages"><div class="bubble incoming">Dinner at 8?<small>7:41</small></div><div class="bubble incoming">The new place on 5th<small>7:42</small></div><div class="bubble outgoing">Sounds good, see you there <small>7:43 <span id="tickMark">✓</span></small></div></div>
+   <div class="message-input"><span>Message</span><b>➤</b></div>
+   <div class="delivery-panel"><b>SECRET · VISIBILITY OF STATUS</b><div class="state-buttons"><button data-state="sent" class="active">Sent</button><button data-state="delivered">Delivered</button><button data-state="read">Read</button></div><div class="state-explain" id="stateExplain">✓ Sent — message left your device.</div></div>
+   <div class="state-chip">3 states <small>2 ticks · 3 meanings</small></div>
+  </div>
+  <div class="annotation"><b>SECRET · CLEAR FEEDBACK</b><span>You always know, without asking.</span></div>
+ </div>
+ <p class="takeaway">You always know, without asking. <strong>Show status when people look.</strong></p>
+</section>
+
+<section class="secret" id="duolingo">
+ <header class="secret-head"><div><div class="number">SECRET 06 — DUOLINGO</div><h2>Don't break the <em>streak.</em></h2></div><span class="counter">06 / 06</span></header>
+ <div class="demo">
+  <div class="demo-label">DUOLINGO · STREAK PROTECTION</div>
+  <div class="streak-ui">
+   <div class="flame">♨</div><div class="streak-number">47</div><div class="streak-caption">DAY STREAK</div>
+   <div class="week-dots"><span>✓</span><span>✓</span><span>✓</span><span>✓</span><span>✓</span><span>✓</span><span class="empty">·</span></div>
+   <div class="streak-reminder"><div><b>Practice tomorrow</b><small>Keep your 47-day streak alive.</small></div><button id="remindBtn">Remind me</button></div>
+   <div class="reminder-feedback" id="reminderFeedback">Your streak is waiting for you.</div>
+  </div>
+  <div class="annotation"><b>SECRET · LOSS AVERSION</b><span>Protect progress worth keeping.</span></div>
+ </div>
+ <p class="takeaway">So missing a day hurts. <strong>Protect progress worth keeping.</strong></p>
+</section>
+</div>
+<section class="summary"><div class="eyebrow"><i></i> APP SECRETS · SUMMARY</div><h2>Six apps.<br><em>Six secrets.</em></h2><ol><li><b>Instagram</b><span>Make the action area bigger than the icon.</span></li><li><b>Google</b><span>Let people pick instead of typing.</span></li><li><b>Netflix</b><span>Context beats clutter.</span></li><li><b>Amazon</b><span>Reduce the path to action.</span></li><li><b>WhatsApp</b><span>Show status when people look.</span></li><li><b>Duolingo</b><span>Protect progress worth keeping.</span></li></ol><p class="creator">@motion_ui_interface</p><a class="back" href="#instagram">↑ BACK TO THE EXPERIMENTS</a></section>
+<footer><span>INTERFACE LAB / APP SECRETS 06</span><span>BUILT FOR THE DETAILS.</span></footer>
+</main>
+<script src="app.js"></script>
+</body></html>
